@@ -1,0 +1,15 @@
+# System Monitor Dashboard - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies with version pins
+psutil==5.9.8
+PyQt5==5.15.10
+
+# Media search
+yt-dlp>=2023.1.1
+
+# Export functionality
+xlsxwriter>=3.1.0
+
+# Optional: for Open Interpreter integration
+# open-interpreter==0.1.6  # Uncomment if needed

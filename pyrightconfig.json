@@ -1,0 +1,10 @@
+{
+  "reportMissingTypeStubs": false,
+  "reportUnknownMemberType": false,
+  "reportUnknownVariableType": false,
+  "reportUnknownArgumentType": false,
+  "reportMissingImportSource": false,
+  "reportMissingImports": false,
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic"
+}
